@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ODS 13: El Impacto Oculto del Calentamiento Global</title>
+    <style>
+        /* --- ESTILOS GENERALES --- */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            line-height: 1.8;
+            color: #1a202c; 
+            background-color: #f8fafc; 
+            padding-bottom: 80px;
+        }
+
+        /* --- CABECERA --- */
+        header {
+            background: linear-gradient(135deg, #112c1c 0%, #1e4631 100%); 
+            color: #ffffff;
+            padding: 80px 20px;
+            text-align: center;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+            margin-bottom: 50px;
+        }
+
+        .header-tag {
+            background-color: #38a169;
+            color: #ffffff;
+            padding: 6px 18px;
+            font-size: 0.9rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            border-radius: 20px;
+            display: inline-block;
+            margin-bottom: 20px;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            font-weight: 800;
+            margin-bottom: 20px;
+            letter-spacing: -0.5px;
+            line-height: 1.2;
+            color: #ffffff;
+        }
+
+        header .subtitle {
+            font-size: 1.35rem;
+            max-width: 850px;
+            margin: 0 auto;
+            color: #ffffff; /* Texto en blanco de alto contraste */
+            font-weight: 600;
+            line-height: 1.6;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.5); 
+        }
+
+        /* --- CONTENEDOR PRINCIPAL --- */
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* --- SECCIONES --- */
+        section {
+            background-color: #ffffff;
+            padding: 50px;
+            border-radius: 14px;
+            margin-bottom: 40px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+            border: 1px solid #e2e8f0;
+        }
+
+        h2 {
+            color: #1c4530;
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 25px;
+            border-left: 6px solid #38a169;
+            padding-left: 20px;
+        }
+
+        h3 {
+            color: #2c5282;
+            font-size: 1.5rem;
+            margin-top: 35px;
+            margin-bottom: 15px;
+            font-weight: 700;
+            border-bottom: 2px solid #edf2f7;
+            padding-bottom: 10px;
+        }
+
+        h4 {
+            color: #2d3748;
+            font-size: 1.2rem;
+            margin-top: 25px;
+            margin-bottom: 10px;
+            font-weight: 600;
+            padding-left: 5px;
+        }
+
+        p {
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+            color: #2d3748;
+        }
+
+        strong {
+            color: #000000;
+            font-weight: 700;
+        }
+
+        /* --- SECCIÓN DE NOTICIAS --- */
+        .news-container {
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+            margin-top: 20px;
+        }
+
+        .news-card {
+            border-left: 4px solid #dd6b20; /* Color naranja para denotar noticia/alerta */
+            background-color: #fffaf0;
+            padding: 25px;
+            border-radius: 0 10px 10px 0;
+            border-top: 1px solid #feebc8;
+            border-right: 1px solid #feebc8;
+            border-bottom: 1px solid #feebc8;
+        }
+
+        .news-meta {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            color: #dd6b20;
+            font-weight: 700;
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+        }
+
+        .news-card h3 {
+            color: #2d3748;
+            margin-top: 0;
+            border-bottom: none;
+            padding-bottom: 0;
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+        }
+
+        /* --- DESGLOSE INTERNO --- */
+        .bloque-desglose {
+            background-color: #fcfdfd;
+            border: 1px solid #edf2f7;
+            border-radius: 10px;
+            padding: 35px;
+            margin-top: 30px;
+            margin-bottom: 30px;
+        }
+
+        .bloque-desglose ul {
+            list-style-type: disc;
+            padding-left: 25px;
+            margin-top: 10px;
+            margin-bottom: 20px;
+        }
+
+        .bloque-desglose li {
+            margin-bottom: 12px;
+            font-size: 1.1rem;
+            color: #2d3748;
+        }
+
+        /* --- TABLA COMPARATIVA --- */
+        .table-responsive {
+            overflow-x: auto;
+            margin-top: 30px;
+            border-radius: 10px;
+            border: 1px solid #cbd5e0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+            background-color: #ffffff;
+        }
+
+        th {
+            background-color: #24523b;
+            color: #ffffff;
+            padding: 20px;
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+
+        td {
+            padding: 20px;
+            border-bottom: 1px solid #e2e8f0;
+            font-size: 1.1rem;
+            vertical-align: top;
+            color: #2d3748;
+        }
+
+        tr:last-child td {
+            border-bottom: none;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f7fafc;
+        }
+
+        /* --- LISTAS DE ACCIÓN --- */
+        .action-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            margin-top: 25px;
+        }
+
+        .action-list li {
+            background-color: #f0fff4;
+            border: 1px solid #9ae6b4;
+            padding: 20px 25px;
+            border-radius: 10px;
+            position: relative;
+            padding-left: 60px;
+            font-size: 1.1rem;
+            color: #22543d;
+        }
+
+        .action-list li::before {
+            content: "✓";
+            position: absolute;
+            left: 22px;
+            top: 24px;
+            background-color: #276749;
+            color: #ffffff;
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.85rem;
+            font-weight: bold;
+        }
+
+        /* --- DESTACADO / FRASE --- */
+        .quote-box {
+            background-color: #e6fffa;
+            border: 1px solid #b2f5ea;
+            border-left: 8px solid #319795;
+            padding: 35px;
+            border-radius: 4px 14px 14px 4px;
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        .quote-box p {
+            font-size: 1.4rem;
+            font-style: italic;
+            color: #1d4044;
+            margin-bottom: 12px;
+            font-weight: 700;
+        }
+
+        .quote-box span {
+            font-size: 1rem;
+            color: #4a5568;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            font-weight: 600;
+        }
+
+        /* --- RESPONSIVE --- */
+        @media (max-width: 768px) {
+            header h1 { font-size: 2.2rem; }
+            header .subtitle { font-size: 1.15rem; }
+            section { padding: 25px; }
+            .bloque-desglose { padding: 20px; }
+            th, td { padding: 14px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <span class="header-tag">ODS #13: Acción por el Clima</span>
+        <h1>El Espejo del Clima</h1>
+        <p class="subtitle">Descubre los verdaderos motores invisibles del calentamiento global. Por qué la suma de nuestras decisiones cotidianas pesa más que las industrias señaladas de siempre.</p>
+    </header>
+
+    <main class="container">
+        
+        <section>
+            <h2>El Origen Oculto de las Emisiones</h2>
+            <p>Es común atribuir el cambio climático únicamente a factores externos ajenos a nuestro control directo, como las plantas termoeléctricas o la manufactura pesada. Sin embargo, estas industrias no operan en el vacío: existen para satisfacer una demanda incesante de bienes, servicios y confort digital. El <strong>ODS 13 (Acción por el Clima)</strong> plantea la urgencia de transformar radicalmente nuestras dinámicas de consumo para frenar el aumento de la temperatura global.</p>
+        </section>
+
+        <section>
+            <h2>Centro de Noticias: ¿Qué está pasando hoy?</h2>
+            <p>El estado de la crisis climática evoluciona rápidamente. Las últimas investigaciones confirman que el verdadero desafío ya no está solo en las chimeneas industriales, sino en la aceleración de nuestras infraestructuras de consumo moderno:</p>
+            
+            <div class="news-container">
+                
+                <div class="news-card">
+                    <div class="news-meta">Informe Tecnológico • Tendencia Global</div>
+                    <h3>El auge de la Inteligencia Artificial dispara el consumo de los Centros de Datos</h3>
+                    <p>Las últimas evaluaciones globales de la industria tecnológica revelan que el procesamiento de datos requerido para entrenar y usar herramientas de Inteligencia Artificial Generativa está duplicando la demanda energética de los servidores. Una sola consulta a un sistema de IA consume hasta diez veces más electricidad que una búsqueda tradicional en internet, lo que obliga a los países a mantener encendidas centrales eléctricas basadas en combustibles fósiles para evitar apagones en la red.</p>
+                </div>
+
+                <div class="news-card">
+                    <div class="news-meta">Reporte de Sostenibilidad • Alimentos</div>
+                    <h3>El desperdicio mundial de comida alcanza un nuevo pico crítico</h3>
+                    <p>Los recientes datos del Programa de las Naciones Unidas para el Medio Ambiente (PNUMA) confirman que los hogares siguen siendo los principales responsables del descarte de alimentos, superando a los restaurantes y comercios. Este desperdicio masivo no solo representa una crisis humanitaria, sino climática: la descomposición de estos residuos orgánicos en los vertederos municipales está liberando volúmenes récord de gas metano (CH₄), acelerando el calentamiento a corto plazo.</p>
+                </div>
+
+                <div class="news-card">
+                    <div class="news-meta">Actualidad Regulatoria • Moda</div>
+                    <h3>Presión internacional ante el volumen de desecho de la "Moda Ultra-Rápida"</h3>
+                    <p>Diversos organismos ambientales alertan sobre el colapso de vertederos en países en desarrollo debido al descarte de toneladas de ropa sintética sin usar o de un solo uso. La proliferación de plataformas de comercio electrónico que envían millones de paquetes individuales diariamente en vuelos de carga transcontinentales ha elevado la huella de CO₂ de la industria textil a niveles nunca antes registrados, impulsando debates sobre impuestos climáticos severos al transporte aéreo de mercancías no esenciales.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <section>
+            <h2>Desglose Técnico y Estadístico de los Temas</h2>
+            <p>A continuación, analizamos al detalle los procesos biológicos, tecnológicos y logísticos que convierten nuestros hábitos diarios en potentes fuentes de gases de efecto invernadero (GEI).</p>
+            
+            <div class="bloque-desglose">
+                <h3>🍔 1. La Cadena de Suministro Alimentaria y la Ganadería</h3>
+                <p>La producción de alimentos, especialmente de origen animal, involucra una serie de procesos críticos altamente contaminantes que suelen pasarse por alto en las discusiones cotidianas:</p>
+                
+                <h4>El Proceso de Fermentación Entérica</h4>
+                <p>Los animales rumiantes (como las vacas y ovejas) poseen un sistema digestivo especializado que degrada la celulosa de las plantas. Este proceso biológico genera subproductos gaseosos en forma de <strong>metano (CH₄)</strong>. Aunque permanece menos tiempo en la atmósfera que el dióxido de carbono (CO₂), el metano tiene una capacidad de atrapar el calor térmico hasta 28 veces superior en un periodo de 100 años.</p>
+                
+                <h4>Destrucción de Sumideros de Carbono</h4>
+                <ul>
+                    <li><strong>Deforestación inducida:</strong> El crecimiento de la demanda global de carne requiere la expansión constante de tierras de pastoreo y monocultivos de soya para forraje. Esto provoca la quema intencional de miles de hectáreas de bosques tropicales.</li>
+                    <li><strong>Liberación de carbono retenido:</strong> Cuando un bosque es destruido, todo el carbono almacenado en las raíces y troncos de los árboles se oxida y se libera instantáneamente a la atmósfera en forma de CO₂.</li>
+                </ul>
+
+                <h4>Logística de Conservación y Fertilizantes</h4>
+                <p>Mantener la carne fresca desde los centros de producción hasta los supermercados exige una cadena de frío ininterrumpida que consume energía las 24 horas del día. Además, el uso masivo de fertilizantes basados en nitrógeno para acelerar los cultivos agrícolas libera <strong>óxido nitroso (N₂O)</strong>, un gas que es casi 300 veces más dañino para la atmósfera que el propio CO₂.</p>
+            </div>
+
+            <div class="bloque-desglose">
+                <h3>💻 2. La Infraestructura Tecnológica e Internet</h3>
+                <p>Debido a que los datos digitales no se pueden ver ni tocar físicamente, existe la falsa percepción de que el uso de internet es una actividad limpia. La realidad técnica es radicalmente opuesta:</p>
+                
+                <h4>El Gasto Energético de los Centros de Datos</h4>
+                <p>La "nube" no es etérea; consiste en complejos masivos llenos de miles de servidores físicos interconectados. Estos procesadores generan altas temperaturas al trabajar con algoritmos, lo que obliga al uso continuo de plantas industriales de refrigeración por agua y aire acondicionado que consumen gigavatios de electricidad provenientes, en su mayoría, de combustibles fósiles.</p>
+                
+                <h4>El Procesamiento de Datos según la Actividad</h4>
+                <ul>
+                    <li><strong>Streaming en Alta Definición (HD/4K):</strong> Transmitir millones de píxeles por segundo a través de redes móviles y fibra óptica satura los servidores de distribución, multiplicando el consumo de energía por cada hora de reproducción frente a una descarga de texto o audio simple.</li>
+                    <li><strong>Almacenamiento Redundante (Basura Digital):</strong> Mantener almacenados de por vida correos electrónicos con archivos pesados que nunca se abrirán, fotos duplicadas o respaldos automáticos en servidores remotos exige que discos duros industriales permanezcan encendidos y ventilados perpetuamente.</li>
+                </ul>
+            </div>
+
+            <div class="bloque-desglose">
+                <h3>👕 3. El Ciclo de Vida de la Moda Rápida (Fast Fashion)</h3>
+                <p>La industria textil ha acelerado sus ritmos de manufactura para vender ropa de uso efímero, generando un impacto ambiental crítico en toda su cadena de valor:</p>
+                
+                <h4>Dependencia de la Industria Petroquímica</h4>
+                <p>Aproximadamente el 60% de las prendas producidas hoy en día contienen fibras sintéticas como el poliéster, el nailon y el acrílico. Estos materiales son plásticos derivados directamente del petróleo refinado. El proceso de síntesis molecular de estas fibras requiere altas temperaturas y libera un volumen masivo de carbono industrial.</p>
+                
+                <h4>La Huella del Transporte Transcontinental</h4>
+                <ul>
+                    <li><strong>Rutas fragmentadas:</strong> Debido a la búsqueda de mano de obra barata, el diseño de una prenda ocurre en un país, el hilado en otro, el teñido químico en un tercero y su venta final en el extremo opuesto del mundo.</li>
+                    <li><strong>Logística marítima:</strong> El transporte de estos gigantescos volúmenes de mercancía depende de buques de carga que queman combustibles pesados altamente concentrados en azufre y carbono, contaminando los océanos y la atmósfera de manera continua.</li>
+                </ul>
+            </div>
+
+            <div class="bloque-desglose">
+                <h3>❄️ 4. La Climatización del Hogar y los Gases Fluorados</h3>
+                <p>Mantener nuestras casas a una temperatura cómoda mediante aire acondicionado y sistemas de calefacción es uno de los motores de calentamiento global de más rápido crecimiento en el mundo.</p>
+                
+                <h4>Los Hidrofluorocarbonos (HFC)</h4>
+                <p>Los aires acondicionados y refrigeradores domésticos utilizan gases refrigerantes conocidos como HFC para enfriar el aire. Aunque estos gases no dañan la capa de ozono, son potentes gases de efecto invernadero. Si un equipo tiene microfugas o se desecha de forma incorrecta, estos gases escapan. Su potencial de calentamiento global es hasta <strong>15,000 veces mayor</strong> que el del CO₂.</p>
+                
+                <h4>La Paradoja del Enfriamiento</h4>
+                <ul>
+                    <li><strong>Círculo vicioso:</strong> A medida que el planeta se calienta debido al cambio climático, las personas compran y usan más sistemas de aire acondicionado.</li>
+                    <li><strong>Demanda eléctrica pico:</strong> El uso masivo de estos aparatos satura las redes eléctricas urbanas durante los meses de verano, obligando a encender plantas termoeléctricas de reserva que queman carbón o gas para suplir la demanda inmediata.</li>
+                </ul>
+            </div>
+
+            <div class="bloque-desglose">
+                <h3>🥤 5. La Crisis Oculta de la Production de Plásticos</h3>
+                <p>Generalmente asociamos el problema del plástico con la contaminación de los océanos y el daño a la fauna marina, pero su relación directa con el calentamiento global comienza mucho antes de que se convierta en basura.</p>
+                
+                <h4>El Origen Fósil del Plástico</h4>
+                <p>El 99% de los plásticos de un solo uso (botellas, bolsas, empaques) se fabrican a partir de combustibles fósiles (petróleo y gas natural). El proceso de extracción, refinamiento y "craqueo" químico necesario para convertir el petróleo en resina plástica es una actividad industrial masiva que libera millones de toneladas de CO₂ a la atmósfera de manera continua.</p>
+                
+                <h4>El Problema de la Gestión de Residuos</h4>
+                <ul>
+                    <li><strong>Incineración de plásticos:</strong> A nivel mundial, una gran parte de los residuos plásticos que no se pueden reciclar terminan siendo incinerados en vertederos, lo que equivale a quemar combustibles fósiles directamente en el cielo abierto.</li>
+                    <li><strong>Degradación solar:</strong> Cuando los plásticos quedan expuestos a la radiación solar en la tierra o el agua, liberan lentamente gases de efecto invernadero como el metano y el etileno a medida que se descomponen en microplásticos.</li>
+                </ul>
+            </div>
+
+            <div class="bloque-desglose">
+                <h3>📱 6. La Obsolescencia de Dispositivos y la Huella de Manufactura</h3>
+                <p>Cambiar de teléfono celular, tableta o computadora cada dos años genera un impacto climático masivo concentrado en un momento invisible para el usuario: la fase de fabricación.</p>
+                
+                <h4>La Huella de Carbono Embebida</h4>
+                <p>Para la mayoría de los productos eléctricos, el mayor consumo de energía ocurre durante su uso diario. Sin embargo, en el caso de los teléfonos inteligentes modernos, entre el <strong>80% y el 90% de su huella de carbono total de por vida</strong> se genera antes de que el usuario abra la caja por primera vez, debido a los complejos procesos de minería de tierras raras y fundición de semiconductores de alta precisión.</p>
+                
+                <h4>Minería y Refinamiento Global</h4>
+                <ul>
+                    <li><strong>Extracción de recursos escasos:</strong> Componentes como el cobalto, el litio y el oro requieren la remoción de toneladas de tierra mediante maquinaria pesada basada en diésel y procesos químicos de refinamiento que consumen cantidades masivas de energía de fuentes no renovables.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section>
+            <h2>Mitos del Carbón frente al Descuido Doméstico</h2>
+            <p>Este análisis contrasta percepciones comunes de contaminación con realidades numéricas aplicadas a las dinámicas cotidianas del hogar:</p>
+            
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Acción Diaria o Mito Común</th>
+                            <th>Análisis Detallado de la Carga Atmosférica</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Consumo Eléctrico Pasivo</strong><br><small>(Mantener transformadores y pantallas conectadas sin encender)</small></td>
+                            <td>Los circuitos internos de televisores, microondas y cargadores siguen demandando corriente constante para mantener luces LED de estado o memorias internas (Consumo Vampiro). A nivel global, este goteo energético silencioso es responsable de un porcentaje considerable del uso de carbón en las centrales eléctricas base.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Pérdida de Alimentos Organizados</strong><br><small>(Desechar residuos de comida vegetal o animal a la basura regular)</small></td>
+                            <td>Al compactarse la basura en los vertederos municipales, los alimentos se descomponen mediante procesos anaerobios (sin oxígeno). Bacterias específicas producen metano puro en lugar de descomponerse de forma natural, elevando el impacto de calentamiento global del vertedero por encima de muchos centros logísticos.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Sistemas de Calefacción Hidrológica</strong><br><small>(Duchas prolongadas con calderas eléctricas o de gas de paso)</small></td>
+                            <td>Elevar la temperatura del agua requiere una transferencia térmica masiva de energía en pocos segundos. Una ducha diaria que exceda los límites recomendados quema de forma indirecta más recursos energéticos que el desplazamiento diario en un transporte eficiente o eléctrico de rango medio.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Uso Ineficiente del Aire Acondicionado</strong><br><small>(Configurar el termostato a temperaturas extremadamente bajas como 16 grados)</small></td>
+                            <td>Exigirle al motor un esfuerzo máximo continuo eleva el consumo eléctrico del hogar hasta un 30% más por cada grado de diferencia con el exterior. Además, acelera el desgaste físico de los sellos del compresor, provocando fugas invisibles de gases refrigerantes HFC de alto impacto climático.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Adquisición de Bebidas Embotelladas Diarias</strong><br><small>(Comprar agua o refrescos en envases de plástico PET desechables)</small></td>
+                            <td>Aceptar el envase desechable financia directamente la extracción de petróleo necesaria para su fabricación química. El transporte logístico de líquidos embotellados en camiones pesados añade toneladas de CO₂ adicionales frente al uso de sistemas de filtración local o botellas reutilizables.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section>
+            <h2>Líneas de Acción bajo el Marco del ODS 13</h2>
+            <p>La mitigación del calentamiento global requiere modificaciones en las pautas de consumo que frenen la producción desmedida de gases contaminantes:</p>
+            
+            <ul class="action-list">
+                <li><strong>Rebalanceo Nutricional:</strong> Disminuir la frecuencia de consumo de carnes rojas mitiga directamente la demanda de ganadería intensiva, reduciendo la tasa de deforestación en zonas críticas del planeta.</li>
+                <li><strong>Mantenimiento de Datos Responsable:</strong> Realizar depuraciones periódicas en bandejas de correo digital, evitar resoluciones excesivas en dispositivos pequeños y limitar el almacenamiento automatizado innecesario en servidores remotos.</li>
+                <li><strong>Desconexión Física de Terminales:</strong> Utilizar disyuntores mecánicos o regletas con interruptores integrados para asegurar el corte absoluto de energía eléctrica en aparatos de uso secundario durante las horas nocturnas.</li>
+                <li><strong>Consumo Textil Circular:</strong> Priorizar la adquisición de indumentaria basada en fibras orgánicas recuperadas, dar un correcto mantenimiento a las prendas actuales para prolongar su durabilidad y frenar la compra por tendencias semanales.</li>
+                <li><strong>Climatización Eficiente y Sostenible:</strong> Configura tu aire acondicionado a una temperatura estable (entre 24 y 25 grados). Realiza mantenimientos anuales para evitar fugas de gases refrigerantes HFC y limpia los filtros para optimizar el gasto de luz.</li>
+                <li><strong>Rechazo Total al Plástico de un Solo Uso:</strong> Adopta termos metálicos, bolsas de tela para las compras y prefiere productos a granel o con empaques de cartón reciclable para reducir la demanda química de resinas plásticas de origen fósil.</li>
+                <li><strong>Alarga la Vida de tu Tecnología:</strong> Evita cambiar de teléfono o computadora solo por moda o actualizaciones estéticas. Cuando un dispositivo falle, prioriza su reparación o compra equipos reacondicionados para diluir el impacto ambiental de su manufactura original.</li>
+            </ul>
+        </section>
+
+        <div class="quote-box">
+            <p>"La mayor amenaza para nuestro planeta es la creencia de que alguien más lo salvará."</p>
+            <span>– Robert Swan, Explorador ambiental</span>
+        </div>
+
+    </main>
+
+</body>
+</html>
